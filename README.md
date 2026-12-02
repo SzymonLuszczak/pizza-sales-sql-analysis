@@ -57,13 +57,13 @@ Celem analizy było zbadanie kondycji finansowej lokalu, identyfikacja szczytów
    * *Rekomendacja:* Zwiększenie obsady kuchni i dostawców w tych dwóch blokach godzinowych oraz wprowadzenie promocji w godzinach popołudniowych (14:00–16:00).
 
 2. **Zarządzanie rozmiarami w menu:**
-   * Rozmiar **L** generuje ponad 45% całego przychodu (`375 318,70 $`), podczas gdy rozmiar **XXL** sprzedał się zaledwie w **28 sztukach** przez cały rok (`1 006,60 $`).
-   * *Rekomendacja:* Wycofanie rozmiaru XXL z karty dań w celu redukcji kosztów magazynowania niestandardowych opakowań i składników.
+  *  Rozmiary L i M odpowiadają za główny trzon sprzedaży, natomiast rozmiary XL i XXL generują marginalny udział w skali całego roku.
+* *Rekomendacja:* Wycofanie rozmiarów XL i XXL ze stałego menu, aby uprościć zatowarowanie (brak konieczności stałego trzymania nietypowych pudełek i dużych porcji ciasta), a następnie przywracanie ich jako **oferty limitowanej (Limited-Time Offer)** wyłącznie w miesiącach o najwyższej dynamice sprzedaży (widocznej w analizie MoM%). Pozwoli to wykorzystać efekt sezonowości i nowości bez generowania stałych kosztów magazynowych.
+
 
 3. **Uproszczenie menu (Najsłabsze pozycje):**
-   * *The Brie Carre Pizza* (`490` sprzedanych sztuk, `11 588,50 $` przychodu) wyraźnie odstaje od reszty karty.
-   * *Rekomendacja:* Usunięcie lub zastąpienie tej pozycji nowym produktem sezonowym, przy jednoczesnym mocnym promowaniu liderów swoich kategorii (*The Thai Chicken Pizza*, *The Classic Deluxe Pizza*).
-
+   *  Ostatnie 5 pozycji w zestawieniu generuje znikomy przychód, jednocześnie wymagając utrzymywania w magazynie specyficznych składników, które nie występują w innych daniach.
+* *Rekomendacja:* Usunięcie 2–3 najsłabszych pozycji ze stałego menu lub zastąpienie ich nowymi wariantami opartymi wyłącznie na składnikach wykorzystywanych już w bestsellerach z grupy TOP 3. Ograniczy to marnowanie żywności (food cost) i przyspieszy pracę na kuchni.
 ---
 
 ## 📂 Struktura repozytorium
